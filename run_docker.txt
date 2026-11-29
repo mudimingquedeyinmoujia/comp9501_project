@@ -1,0 +1,1 @@
+docker run -it --name trellis2_dev --gpus all -p 8066:22 -v D:\Docker_projs\MeshBDF:/workspace/MeshBDF:rw  song21/trellis2:v2
